@@ -1,4 +1,3 @@
-cat <<'EOF' > .github/workflows/ci-cd.yml
 name: Docker CI/CD Pipeline
 
 on:
@@ -31,4 +30,3 @@ jobs:
 
       - name: 5. Push Verified Image to Docker Hub
         run: docker push ${{ secrets.DOCKER_USERNAME }}/vss-cicd-inft231101009:latest
-EOF
